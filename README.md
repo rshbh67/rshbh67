@@ -29,5 +29,5 @@
 ### 🤝 Let's Connect
 
 - **LinkedIn:** [linkedin.com/in/rishabh-kumar-3a546a1b3](https://www.linkedin.com/in/rishabh-kumar-3a546a1b3/)
-- **Email:** [rishabhkumar85798@gmail.com](rishabhkumar85798@gmail.com)
+- **Email:** [rishabhkumar85798@gmail.com]
 - **Location:** Noida, India
