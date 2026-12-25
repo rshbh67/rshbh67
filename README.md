@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=22C55E&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Rishabh+Kumar;QA+%26+Software+Engineer;Python+%7C+C%2B%2B+%7C+SQL+Automation" alt="Typing SVG" />
+</p>
+
+
 # Hi, I'm Rishabh Kumar 👋
 
 **Software Engineer @ Info Edge (99acres)** | Building reliable automation, backend tools, and practical software.
