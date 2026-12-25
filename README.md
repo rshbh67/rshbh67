@@ -1,6 +1,6 @@
 # Hi, I'm Rishabh Kumar 👋
 
-**QA & Software Engineer @ Info Edge (99acres)** | Building reliable automation, backend tools, and practical software.
+**Software Engineer @ Info Edge (99acres)** | Building reliable automation, backend tools, and practical software.
 
 ---
 
@@ -29,4 +29,5 @@
 ### 🤝 Let's Connect
 
 - **LinkedIn:** [linkedin.com/in/rishabh-kumar-3a546a1b3](https://www.linkedin.com/in/rishabh-kumar-3a546a1b3/)
+- **LinkedIn:** [linkedin.com/in/rishabh-kumar-3a546a1b3](rishabhkumar85798@gmail.com)
 - **Location:** Noida, India
